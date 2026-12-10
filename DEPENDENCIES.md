@@ -14,3 +14,5 @@ The source import closure is bundled under `vendor/`. Package names, namespaces 
 | LaguerrePilot | Imported Laguerre identities |
 
 All required companion mathematical inputs are included as source. [Licences](THIRD_PARTY_NOTICES.md)
+
+The JSON lockfile uses Lean's quoted name spelling for package names containing hyphens. In environments with a read-only home directory, set `MATHLIB_CACHE_DIR` to a writable directory as in the README. The public cache endpoint may be restricted by network policy. The clean compilation described in [VERIFICATION_REPORT.md](VERIFICATION_REPORT.md) used isolated cached artifacts of the exact pinned public dependencies and rebuilt all release and companion inputs from bundled source.

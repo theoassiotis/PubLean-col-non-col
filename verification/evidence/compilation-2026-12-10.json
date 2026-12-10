@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "source_commit": "9952f08bb06435512ae68b562202d17ba5e4925c",
+  "source_tree": "90976fa179a1eb61f551561b0c12eeca5dfc5ec4",
+  "platform": "Linux 6.18.64 x86_64",
+  "lean": "v4.36.0-rc1",
+  "compiler_commit": "c9afcddf514a6772bd4d649f7cfc04eff0b9f15e",
+  "mathlib_commit": "625d8914199bc567cca9b91f90e8e5afafa5ae51",
+  "lean_num_threads": 2,
+  "commands": [
+    {
+      "command": "lake --no-ansi build",
+      "exit": 0,
+      "jobs": 8333
+    },
+    {
+      "command": "lake --no-ansi build verification.Check",
+      "exit": 0,
+      "jobs": 11609
+    },
+    {
+      "command": "lake env lean -DautoImplicit=false verification/Check.lean",
+      "exit": 0
+    },
+    {
+      "command": "python3 -B verification/check.py --axiom-log <axioms-log>",
+      "exit": 0
+    }
+  ],
+  "fresh_release_and_companion_artifacts": true,
+  "public_dependency_artifacts": "Cached artifacts at the exact nine locked public dependency revisions. No release or companion module roots were present in those cache directories.",
+  "cache_downloads": [
+    {
+      "command": "lake exe cache get",
+      "exit": 1,
+      "reason": "Default cache directory was read-only."
+    },
+    {
+      "command": "MATHLIB_CACHE_DIR=<writable-cache> lake exe cache get",
+      "exit": 143,
+      "reason": "Stopped after repeated proxy HTTP 403 failures. No cache downloads succeeded."
+    }
+  ],
+  "changes_to_build_inputs": "Quoted the five hyphenated local package names in the JSON lockfile as required by the pinned Lake parser. Paths, resolved names and all revisions are identical.",
+  "mathematical_source_changes": 0,
+  "historical_evidence": "Existing files byte-identical to the source payload.",
+  "new_comparator_or_independent_kernel_runs": false,
+  "logs": {
+    "clean-build-2026-12-10.log": "7b022d50fbdef1dcb62e70f2fbdc553c05604ab48a8bd9386fd23f0905fbda53",
+    "interface-build-2026-12-10.log": "1345ff508b7a6a5e1841632fd9c3ef6ce8af89d6bd68ffe415b4859b57177da1",
+    "axioms-2026-12-10.log": "094ce5fd0ba21f6f5a531defa6b93c9e576b5b527cea32e400ab44a7e1e3cb0b",
+    "source-check-2026-12-10.log": "b0791a6ec7a2def44e7c39e2a51d3c5922a16e95ecf08bbf3739d8352a45f8fd"
+  },
+  "log_transformations": "Checkout absolute-path prefixes and ANSI color escapes removed. Diagnostics and outcomes retained."
+}

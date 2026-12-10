@@ -38,7 +38,7 @@ public dependency revisions. Companion source is included under `vendor/`.
 See [DEPENDENCIES.md](DEPENDENCIES.md).
 
 ```sh
-lake exe cache get
+MATHLIB_CACHE_DIR="$PWD/.lake/mathlib-cache" lake exe cache get
 lake build
 ```
 

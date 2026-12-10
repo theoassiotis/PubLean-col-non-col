@@ -1,0 +1,9 @@
+'CollisionNoncollision.theorem12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionNoncollision.theorem14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.verification.Check.0.intervalCollision_capacity_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollisionNoncollision.theorem15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionNoncollision.sineBeta_collision_qe_dichotomy_of_checked_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
