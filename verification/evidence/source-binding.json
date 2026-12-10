@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "historical_checks": "2026-12-06",
+  "compiler_commit": "c9afcddf514a6772bd4d649f7cfc04eff0b9f15e",
+  "comparison": "Lexical executable tokens of copied sources agree with the historical checked sources, including the two-file Orbital Beta compatibility patch. Comparator files and JSON targets agree with their historical interfaces. Package configuration and paths have changed. No fresh packaged build or comparator run is claimed.",
+  "module_counts": {
+    "CollisionNoncollision": 238,
+    "SineBetaDLR": 285,
+    "OrbitalBeta": 183,
+    "LaguerrePilot": 30,
+    "SineBetaTailTriviality": 53,
+    "SineBetaMom": 619,
+    "CBetaE": 199
+  },
+  "executable_token_mismatches": 0
+}

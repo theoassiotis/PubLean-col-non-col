@@ -1,0 +1,8 @@
+name = "sine-beta-dlr"
+version = "0.1.0"
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "SineBetaDLR"

@@ -1,0 +1,64 @@
+Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu, commit c9afcddf514a6772bd4d649f7cfc04eff0b9f15e, Release)
+bubblewrap 0.12.0
+
+[Bubblewrap namespace probe]
+[Bubblewrap namespace probe exit=0]
+
+[TailFactorialKernelBridge]
+'CollisionNoncollision.observationFactorialKernel_eq_factorialMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollisionNoncollision.exists_sineBeta_unit_correlation_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollisionNoncollision.sineBeta_assumption11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionNoncollision.sineBeta_collision_capacity_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionNoncollision.theorem15_of_diffusion_results' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionNoncollision.theorem15_of_one_associated_diffusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionNoncollision.theorem15_of_proper_association' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionNoncollision.theorem15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionNoncollision.sineBeta_subcritical_hit_one_of_irreducible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[TailFactorialKernelBridge exit=0]
+
+[TailIrreducibilityBridge]
+[TailIrreducibilityBridge exit=0]
+
+[TailCoreCapacityBridge]
+[TailCoreCapacityBridge exit=0]
+
+[TailCollisionHandoff]
+'CollisionNoncollision.sineBeta_receiving_irreducible_of_checked_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollisionNoncollision.sineBeta_collision_qe_dichotomy_of_checked_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollisionNoncollision.tail_native_capacity_and_collision_qe_for_receiving_versions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollisionNoncollision.exists_tail_capacity_null_good_exceptional_set_for_receiving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[TailCollisionHandoff exit=0]
+
+[Challenge elaboration]
+verification/comparator/sine/Challenge.lean:8:8: warning: declaration uses `sorry`
+verification/comparator/sine/Challenge.lean:19:8: warning: declaration uses `sorry`
+[Challenge elaboration exit=0]
+
+[Challenge export]
+[Challenge export exit=0]
+
+[Solution elaboration]
+verification/comparator/sine/Solution.lean:30:78: error: Application type mismatch: The argument
+  β
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  0 < ?m.43
+of sort `Prop` in the application
+  sineBeta_collision_qe_dichotomy_of_checked_tail β
+[Solution elaboration exit=1]
+container exit=1

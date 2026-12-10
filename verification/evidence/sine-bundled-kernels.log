@@ -1,0 +1,78 @@
+Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu, commit c9afcddf514a6772bd4d649f7cfc04eff0b9f15e, Release)
+bubblewrap 0.12.0
+
+[Bubblewrap namespace probe]
+[Bubblewrap namespace probe exit=0]
+
+[TailFactorialKernelBridge]
+'CollisionNoncollision.observationFactorialKernel_eq_factorialMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollisionNoncollision.exists_sineBeta_unit_correlation_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollisionNoncollision.sineBeta_assumption11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionNoncollision.sineBeta_collision_capacity_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionNoncollision.theorem15_of_diffusion_results' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionNoncollision.theorem15_of_one_associated_diffusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionNoncollision.theorem15_of_proper_association' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionNoncollision.theorem15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionNoncollision.sineBeta_subcritical_hit_one_of_irreducible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[TailFactorialKernelBridge exit=0]
+
+[TailIrreducibilityBridge]
+[TailIrreducibilityBridge exit=0]
+
+[TailCoreCapacityBridge]
+[TailCoreCapacityBridge exit=0]
+
+[TailCollisionHandoff]
+'CollisionNoncollision.sineBeta_receiving_irreducible_of_checked_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollisionNoncollision.sineBeta_collision_qe_dichotomy_of_checked_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollisionNoncollision.tail_native_capacity_and_collision_qe_for_receiving_versions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollisionNoncollision.exists_tail_capacity_null_good_exceptional_set_for_receiving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[TailCollisionHandoff exit=0]
+
+[Challenge elaboration]
+verification/comparator/sine/Challenge.lean:8:8: warning: declaration uses `sorry`
+verification/comparator/sine/Challenge.lean:19:8: warning: declaration uses `sorry`
+[Challenge elaboration exit=0]
+
+[Challenge export]
+[Challenge export exit=0]
+
+[Solution elaboration]
+[Solution elaboration exit=0]
+
+[Solution export]
+[Solution export exit=0]
+
+[Comparator and bundled kernels]
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl SineBetaMom.exists_phase_extension_of_solvesPhaseSDEOnPast: lean4lean took 1690486
+checked 98438 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 98437 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 98437 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+container exit=137

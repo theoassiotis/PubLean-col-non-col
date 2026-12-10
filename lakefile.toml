@@ -1,0 +1,49 @@
+name = "lean-col-non-col"
+version = "0.1.0"
+defaultTargets = ["CollisionNoncollision"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "625d8914199bc567cca9b91f90e8e5afafa5ae51"
+
+[[require]]
+name = "sine-beta-tail-triviality"
+path = "vendor/SineBetaTailTriviality"
+
+[[require]]
+name = "sine-beta-dlr"
+path = "vendor/SineBetaDLR"
+
+[[require]]
+name = "sine-beta-mom"
+path = "vendor/SineBetaMom"
+
+[[require]]
+name = "lean-orbital-beta"
+path = "vendor/OrbitalBeta"
+
+[[require]]
+name = "cbetae-moments"
+path = "vendor/CBetaE"
+
+[[require]]
+name = "laguerrePilot"
+path = "vendor/LaguerrePilot"
+
+[[lean_lib]]
+name = "CollisionNoncollision"
+
+[[lean_lib]]
+name = "verification"
+
+[[lean_lib]]
+name = "Challenge"
+srcDir = "comparators/core"
+
+[[lean_lib]]
+name = "Solution"
+srcDir = "comparators/core"

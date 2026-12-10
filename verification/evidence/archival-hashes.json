@@ -1,0 +1,47 @@
+{
+  "core-comparator.log": {
+    "original_sha256": "1d7b29cffcad19435adb8f4df582672187d148118823a29fe00d668fe070cdc9",
+    "public_sha256": "85217d2b1d27c71247abd1da37b70425763a72c5e3595e18cec701824284b7fd",
+    "transformation": "Removed container project prefix and replaced local absolute paths. Mathematical diagnostics and exit statuses retained."
+  },
+  "sine-default-comparator.log": {
+    "original_sha256": "034d44df99fb768923c7e8e2a46f9fa9c75a0897678e910aa357ba275f1dd7fa",
+    "public_sha256": "034d44df99fb768923c7e8e2a46f9fa9c75a0897678e910aa357ba275f1dd7fa",
+    "transformation": "Removed container project prefix and replaced local absolute paths. Mathematical diagnostics and exit statuses retained."
+  },
+  "sine-bundled-kernels.log": {
+    "original_sha256": "ac8dbf3c74036e860c5ee7c88f0757a3e1a8c4fd2d1652e622fe5c02f9cf0ea4",
+    "public_sha256": "8bce0f4e303a48071cec8b79ae77f43071bcd02ff70ed9fd2ade2b2e1a663d2c",
+    "transformation": "Removed container project prefix and replaced local absolute paths. Mathematical diagnostics and exit statuses retained."
+  },
+  "core-build.log": {
+    "original_sha256": "ba91f778ec1343f63c11ba42dfa2afee6aee3fe8f2cb0492c7f5eb575f3ab643",
+    "public_sha256": "ba91f778ec1343f63c11ba42dfa2afee6aee3fe8f2cb0492c7f5eb575f3ab643",
+    "transformation": "Removed container project prefix and replaced local absolute paths. Mathematical diagnostics and exit statuses retained."
+  },
+  "sine-build.log": {
+    "original_sha256": "ba91f778ec1343f63c11ba42dfa2afee6aee3fe8f2cb0492c7f5eb575f3ab643",
+    "public_sha256": "ba91f778ec1343f63c11ba42dfa2afee6aee3fe8f2cb0492c7f5eb575f3ab643",
+    "transformation": "Removed container project prefix and replaced local absolute paths. Mathematical diagnostics and exit statuses retained."
+  },
+  "initial-sandbox-failure.log": {
+    "original_sha256": "133cdfc25b5a4175f10643171aecfa6225c5c4f0dbc5d84961e8f13c455486d5",
+    "public_sha256": "30535048517fb7389dd886acc81e74009444797794b1c271579dbe33b021aaa3",
+    "transformation": "Removed container project prefix and replaced local absolute paths. Mathematical diagnostics and exit statuses retained."
+  },
+  "initial-sine-import-failure.log": {
+    "original_sha256": "156d43c6b2706a1b1b0abd5d29859991b5729db744796b44d00c0123c909d0f1",
+    "public_sha256": "154402eac6494946baeaf61d8c0f12aa0e79dca08e84cafa25fc07b285bcd31d",
+    "transformation": "Removed container project prefix and replaced local absolute paths. Mathematical diagnostics and exit statuses retained."
+  },
+  "sine-adapter-elaboration-failure.log": {
+    "original_sha256": "94bfb280b2f27109d72446946bf745255671b4a9f0e2a39360f6a6c80b020e2f",
+    "public_sha256": "0e6d6e24244075a402f95269bfcd3cf3eaf59ca26d3ec7bc8ddd5f0f7756759c",
+    "transformation": "Removed container project prefix and replaced local absolute paths. Mathematical diagnostics and exit statuses retained."
+  },
+  "sine-export-sha256.txt": {
+    "original_sha256": "8ece02c0ad48c0f5fbaedba95953872eed03502597d4443564f40440bc4f52a9",
+    "public_sha256": "8ece02c0ad48c0f5fbaedba95953872eed03502597d4443564f40440bc4f52a9",
+    "transformation": "Removed container project prefix and replaced local absolute paths. Mathematical diagnostics and exit statuses retained."
+  }
+}

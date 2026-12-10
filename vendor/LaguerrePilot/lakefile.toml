@@ -1,0 +1,11 @@
+name = "laguerrePilot"
+version = "0.1.0"
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "LaguerrePilot"
+
+[[lean_lib]]
+name = "LaguerreGeneral"

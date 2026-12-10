@@ -1,0 +1,10 @@
+Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu, commit c9afcddf514a6772bd4d649f7cfc04eff0b9f15e, Release)
+bubblewrap 0.12.0
+
+[Bubblewrap namespace probe]
+[Bubblewrap namespace probe exit=0]
+
+[TailFactorialKernelBridge]
+verification/TailFactorialKernelBridge.lean:1:0: error: object file '.lake/packages/sine-beta-dlr/.lake/build/lib/lean/SineBetaDLR/HuaPickrellNativeLimit.olean' of module SineBetaDLR.HuaPickrellNativeLimit does not exist
+[TailFactorialKernelBridge exit=1]
+container exit=1

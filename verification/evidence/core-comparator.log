@@ -1,0 +1,41 @@
+Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu, commit c9afcddf514a6772bd4d649f7cfc04eff0b9f15e, Release)
+bubblewrap 0.12.0
+
+[Bubblewrap namespace probe]
+[Bubblewrap namespace probe exit=0]
+
+[Challenge elaboration]
+verification/comparator/core/Challenge.lean:8:8: warning: declaration uses `sorry`
+verification/comparator/core/Challenge.lean:18:8: warning: declaration uses `sorry`
+[Challenge elaboration exit=0]
+
+[Challenge export]
+[Challenge export exit=0]
+
+[Solution elaboration]
+[Solution elaboration exit=0]
+
+[Solution export]
+[Solution export exit=0]
+
+[Comparator and bundled kernels]
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 59051 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 59050 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 59050 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+[Comparator and bundled kernels exit=0]
+container exit=0

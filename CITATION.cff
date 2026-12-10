@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the mathematical paper when using this formalisation."
+type: software
+license: Apache-2.0
+title: "Collision and non-collision for diffusions on configuration space: Lean formalisation"
+authors:
+  - family-names: Assiotis
+    given-names: Theo
+  - family-names: Suzuki
+    given-names: Kohei
+preferred-citation:
+  type: article
+  title: "Collision and non-collision for diffusions on configuration space"
+  authors:
+    - family-names: Assiotis
+      given-names: Theo
+    - family-names: Suzuki
+      given-names: Kohei
+  year: 2026
+  url: "https://arxiv.org/abs/2607.22333v1"

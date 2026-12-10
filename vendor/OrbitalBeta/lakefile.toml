@@ -1,0 +1,16 @@
+name = "lean-orbital-beta"
+version = "0.1.0"
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "OrbitalBeta"
+
+[[lean_lib]]
+name = "OV"
+srcDir = "compat/random-entire/upstream"
+
+[[lean_lib]]
+name = "OrbitalBetaRandomEntire"
+srcDir = "compat/random-entire"

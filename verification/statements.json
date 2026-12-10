@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "statements": [
+    {
+      "declaration": "CollisionComparator.noncollision",
+      "signature": "theorem noncollision :\n  ∀ μ : Law, Assumption11 μ →\n    capacity μ CollisionNoncollision.collision = 0 ∧\n      (QuasiRegular μ →\n        Nonempty (ProperlyAssociatedDiffusion μ) ∧\n          ∀ X : ProperlyAssociatedDiffusion μ,\n            QuasiEverywhere μ (fun γ => hitProbability X CollisionNoncollision.collision γ = 0))",
+      "signature_token_sha256": "ee3c99c525f5f254174ad373e45ddee1e7861088edd619090f17270d607b05a8",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": [],
+      "suite": "core"
+    },
+    {
+      "declaration": "CollisionComparator.collision",
+      "signature": "theorem collision :\n  ∀ μ : Law, Assumption13 μ →\n    Closable μ ∧ 0 < capacity μ CollisionNoncollision.collision ∧\n      (QuasiRegular μ →\n        Nonempty (ProperlyAssociatedDiffusion μ) ∧\n          ∀ X : ProperlyAssociatedDiffusion μ,\n            0 < mixedHitProbability X CollisionNoncollision.collision ∧\n              (Irreducible μ →\n                QuasiEverywhere μ (fun γ => hitProbability X CollisionNoncollision.collision γ = 1)))",
+      "signature_token_sha256": "3033d9c5fdc1ecee03f79b90c52b9b561471052a8bb8e544f19c48e8a8a5550e",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": [],
+      "suite": "core"
+    },
+    {
+      "declaration": "CollisionComparator.sineBetaDichotomy",
+      "signature": "theorem sineBetaDichotomy :\n  ∀ (β : ℝ) (μ : Law), 0 < β → SineBetaDLR.IsSineBeta β μ →\n    Closable μ ∧ QuasiRegular μ ∧ Nonempty (ProperlyAssociatedDiffusion μ) ∧\n    (capacity μ CollisionNoncollision.collision = 0 ↔ 1 ≤ β) ∧\n    ((β < 1) → 0 < capacity μ CollisionNoncollision.collision) ∧\n    ∀ X : ProperlyAssociatedDiffusion μ,\n      (QuasiEverywhere μ (fun γ => hitProbability X CollisionNoncollision.collision γ = 0) ↔ 1 ≤ β) ∧\n        ((β < 1) → 0 < mixedHitProbability X CollisionNoncollision.collision)",
+      "signature_token_sha256": "22093546a74f2d3ce77ae788d2d09758dea9b565f7f913b1788a20d9c1ec95a8",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": [],
+      "suite": "sine"
+    },
+    {
+      "declaration": "CollisionComparator.sineBetaTailUpgrade",
+      "signature": "theorem sineBetaTailUpgrade :\n  ∀ (β : ℝ) (μ : Law), 0 < β → SineBetaDLR.IsSineBeta β μ →\n    Nonempty (ProperlyAssociatedDiffusion μ) ∧\n    (capacity μ CollisionNoncollision.collision = 0 ↔ 1 ≤ β) ∧\n    ∀ X : ProperlyAssociatedDiffusion μ,\n      (1 ≤ β → QuasiEverywhere μ (fun θ =>\n        hitProbability X CollisionNoncollision.collision θ = 0)) ∧\n      (β < 1 → 0 < capacity μ CollisionNoncollision.collision ∧\n        QuasiEverywhere μ (fun θ => hitProbability X CollisionNoncollision.collision θ = 1))",
+      "signature_token_sha256": "d9f72989fccfcc890fe697612273534be66cda10b24ff87949bb353058a0b9b0",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": [],
+      "suite": "sine"
+    }
+  ],
+  "defining_sources": [
+    "CollisionNoncollision/Configuration.lean",
+    "CollisionNoncollision/Form.lean",
+    "CollisionNoncollision/Diffusion.lean",
+    "CollisionNoncollision/Statements.lean"
+  ]
+}
