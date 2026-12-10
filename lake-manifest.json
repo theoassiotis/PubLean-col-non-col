@@ -113,7 +113,7 @@
     {
       "type": "path",
       "dir": "vendor/SineBetaTailTriviality",
-      "name": "sine-beta-tail-triviality",
+      "name": "\u00absine-beta-tail-triviality\u00bb",
       "scope": "",
       "inherited": false,
       "manifestFile": "lake-manifest.json",
@@ -122,7 +122,7 @@
     {
       "type": "path",
       "dir": "vendor/SineBetaDLR",
-      "name": "sine-beta-dlr",
+      "name": "\u00absine-beta-dlr\u00bb",
       "scope": "",
       "inherited": false,
       "manifestFile": "lake-manifest.json",
@@ -131,7 +131,7 @@
     {
       "type": "path",
       "dir": "vendor/SineBetaMom",
-      "name": "sine-beta-mom",
+      "name": "\u00absine-beta-mom\u00bb",
       "scope": "",
       "inherited": false,
       "manifestFile": "lake-manifest.json",
@@ -140,7 +140,7 @@
     {
       "type": "path",
       "dir": "vendor/OrbitalBeta",
-      "name": "lean-orbital-beta",
+      "name": "\u00ablean-orbital-beta\u00bb",
       "scope": "",
       "inherited": false,
       "manifestFile": "lake-manifest.json",
@@ -149,7 +149,7 @@
     {
       "type": "path",
       "dir": "vendor/CBetaE",
-      "name": "cbetae-moments",
+      "name": "\u00abcbetae-moments\u00bb",
       "scope": "",
       "inherited": false,
       "manifestFile": "lake-manifest.json",
